@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>All Of Us: Midnight</title>
+    <style>
+      body { background: #07090f; color: #eef2f7; font-family: sans-serif; padding: 30px; max-width: 720px; margin: auto; }
+      h1 { color: #4ea8de; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; }
+      .subtitle { color: #8d99ae; margin-top: 0; font-style: italic; }
+      #roster-bar { display: flex; flex-wrap: wrap; gap: 8px; background: #111622; padding: 12px; border-radius: 6px; border: 1px solid #222c42; margin: 20px 0; }
+      .char-badge { padding: 5px 10px; border-radius: 4px; font-size: 13px; font-weight: bold; }
+      .alive { background: #1b4332; color: #95d5b2; }
+      .protected { background: #1d3557; color: #a8dadc; border: 1px solid #457b9d; }
+      .dead { background: #4a0e12; color: #ff8fa3; text-decoration: line-through; }
+      #game-box { background: #0f141f; padding: 25px; border-radius: 8px; border: 1px solid #222c42; }
+      button { background: #3a86ff; color: #fff; border: none; padding: 12px 18px; margin: 12px 8px 0 0; cursor: pointer; font-size: 15px; border-radius: 5px; font-weight: bold; }
+      button:hover { background: #5aa0ff; }
+      #timer-display { color: #ffb703; font-weight: bold; margin-top: 15px; }
+      #dont-move-zone { display: none; background: #182030; border: 2px solid #4ea8de; padding: 18px; margin-top: 15px; border-radius: 6px; text-align: center; color: #4ea8de; font-weight: bold; }
+      #butterfly { color: #a8dadc; font-style: italic; margin-top: 20px; }
+    </style>
+  </head>
+  <body>
+    <h1>All Of Us: Midnight</h1>
+    <p class="subtitle">Santa Fe, New Mexico — One last double date before college.</p>
+    <div id="roster-bar">
+      <span id="status-Oliver" class="char-badge alive">Oliver: ALIVE</span>
+      <span id="status-Willson" class="char-badge protected">Willson: ALIVE (Core)</span>
+      <span id="status-Nicole" class="char-badge alive">Nicole: ALIVE</span>
+      <span id="status-Sasha" class="char-badge protected">Sasha: ALIVE (Core)</span>
+    </div>
+    <div id="game-box">
+      <h2 id="scene-title">Loading...</h2>
+      <div id="story-text"></div>
+      <div id="timer-display"></div>
+      <div id="dont-move-zone"></div>
+      <div id="choices"></div>
+      <p id="butterfly"></p>
+    </div>
+    <script src="midnight.js"></script>
+  </body>
+</html>
